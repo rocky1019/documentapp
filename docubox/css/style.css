@@ -1,0 +1,17 @@
+/* REMOVE MOBILE BLUE HIGHLIGHT */
+* {
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
+}
+
+/* REMOVE ALL SCROLLBARS */
+::-webkit-scrollbar {
+    display: none;
+}
+
+.doc-list {
+    scrollbar-width: none;
+}
+.doc-list::-webkit-scrollbar {
+    display: none;
+}
